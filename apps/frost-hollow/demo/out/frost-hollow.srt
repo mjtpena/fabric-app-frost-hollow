@@ -1,0 +1,47 @@
+1
+00:00:03,207 --> 00:00:05,913
+On a still midwinter night, cold air drains
+
+2
+00:00:05,913 --> 00:00:08,367
+downhill and pools in the valley floor.
+
+3
+00:00:09,387 --> 00:00:12,674
+Frost Hollow maps all fourteen blocks along the transect,
+
+4
+00:00:12,674 --> 00:00:15,327
+showing the pale cold lake filling the hollow.
+
+5
+00:00:16,127 --> 00:00:18,897
+Switch to the Kill % lens to see which
+
+6
+00:00:18,897 --> 00:00:22,907
+low blocks cross the twenty percent bud-kill threshold.
+
+7
+00:00:23,721 --> 00:00:28,159
+The Today panel ranks unaddressed high-risk blocks, upcoming
+
+8
+00:00:28,159 --> 00:00:31,931
+fan start times, stale samples, and silent loggers.
+
+9
+00:00:32,740 --> 00:00:35,863
+Toggle between Vineyard manager and Vineyard hand
+
+10
+00:00:35,863 --> 00:00:39,050
+to inspect field checks versus override approvals.
+
+11
+00:00:39,857 --> 00:00:43,507
+In Fan switch, skipping protection above twenty percent kill
+
+12
+00:00:43,507 --> 00:00:47,217
+is blocked unless a manager enters a thirty-character reason.
